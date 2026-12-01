@@ -1,0 +1,12 @@
+{
+  "name": "my-express-project",
+  "version": "1.0.0",
+  "description": "Express project with routes and middlewares",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
